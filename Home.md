@@ -1,4 +1,4 @@
-Spiker is a code spike generator for Ruby, adding lightweight boilerplate to your spike directory so that your spike can be developed under test.
+Spiker is a code spike generator for Ruby, adding lightweight boilerplate to your directories so that your ideas can be developed under test.
 
 ## A Generator for Spikes?
 
